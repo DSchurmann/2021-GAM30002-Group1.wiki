@@ -14,6 +14,8 @@ Control a child and a golem, interacting differently with the environment and ea
 > * Pick up and carry child  
 * Swapping characters
 
+***
+
 * SWAPPING CHARACTERS  
 Allows the player to swap control of the current character between the child and the golem.
 * BASIC MOVEMENT  
