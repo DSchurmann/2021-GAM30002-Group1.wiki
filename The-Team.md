@@ -1,6 +1,6 @@
 | Name     | Primary Role             | Secondary Role    |
 | -------- | ------------------------ | ----------------- |
-| Bert     | Programmer               | ----------------- |
+| Bert     | Programmer               |                   |
 | Daniel C | Programmer               | Design (Gameplay) |
 | Daniel S | Programmer               |                   |
 | Darcie   | Lead Artist              |                   |
