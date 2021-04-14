@@ -3,8 +3,8 @@ Welcome to the 2021-GAM30002-Group1 wiki!
 content to a minimum
 
 
-* [Brand Identity](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-brand-identity-and-intended-audience) - Brand Identity and Intended Audience
-* [Machinery](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-machinery) - The Machinery
-* [Platform](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-platform) - The Platform
-* [Schedule](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-schedule) - The Schedule
-* [Team](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-team) - The Team
+* [Brand Identity](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Brand-Identity-and-Intended-Audience) - Brand Identity and Intended Audience
+* [Machinery](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Machinery) - The Machinery
+* [Platform](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Platform) - The Platform
+* [Schedule](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Schedule) - The Schedule
+* [Team](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Team) - The Team
