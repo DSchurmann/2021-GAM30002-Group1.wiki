@@ -4,69 +4,69 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
   
 
-[Mechanic Overview  2](#Mechanic-Overview)
+[Mechanic Overview](#Mechanic-Overview)
 
-[Introduction  2](##Introduction)
+[Introduction](#Introduction)
 
-[Child Capabilities  3](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.w8po29ol6jfr)
+[Child Capabilities](#Child-Capabilities)
 
-[Golem Capabilities  4](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.266ldfiqx38t)
+[Golem Capabilities](#Golem-Capabilities)
 
-[Golem Runes and Possibilities  5](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.lw8ap7ndstts)
+[Golem Runes and Possibilities](#Golem-Runes-and-Possibilities)
 
-[Overview  5](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.lq8fkxgoch52)
+[Overview](#Overview)
 
-[Step Pose (Blue Rune)  6](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.t5nixiuwvcot)
+[Step Pose (Blue Rune)](#Step-Pose)
 
-[Rise Pose (Blue Rune)  12](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.apcy3dv62s0x)
+[Rise Pose (Blue Rune)](#Rise-Pose)
 
-[T Pose (Blue Rune)  19](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.wjpt4mgakoh6)
+[T Pose (Blue Rune)](#T-Pose)
 
-[Smash (Red Rune)  21](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.h42iilp32yho)
+[Smash (Red Rune)](#Smash)
 
-[Lift / Drop (Red Rune)  24](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.7tk48hbidzl2)
+[Lift / Drop (Red Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.7tk48hbidzl2)
 
-[Eye Laser Rune (Blue Rune)  27](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.3fqbsapy5s0e)
+[Eye Laser Rune (Blue Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.3fqbsapy5s0e)
 
-[Leap Rune (Red Rune)  28](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.1s4xn5gdhi6a)
+[Leap Rune (Red Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.1s4xn5gdhi6a)
 
-[Throw Rune (Yellow Rune)  29](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.9ixwg5a8t6nv)
+[Throw Rune (Yellow Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.9ixwg5a8t6nv)
 
-[Soul Shield Rune (Blue)  30](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.jl8x49m7jghg)
+[Soul Shield Rune (Blue)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.jl8x49m7jghg)
 
-[Other Possible Puzzle Mechanic Tools  31](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5f64uy5kuy7z)
+[Other Possible Puzzle Mechanic Tools](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5f64uy5kuy7z)
 
-[Buttons / Levers (Trigger)  31](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5jwqs0fzpie2)
+[Buttons / Levers (Trigger)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5jwqs0fzpie2)
 
-[Soul Box / Crystals (Trigger)  33](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.x0k8ewyydrom)
+[Soul Box / Crystals (Trigger)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.x0k8ewyydrom)
 
-[Lifts (Action)  34](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.24amnbue0vh8)
+[Lifts (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.24amnbue0vh8)
 
-[Bridges (Action)  35](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.uedjvdxg9b47)
+[Bridges (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.uedjvdxg9b47)
 
-[Gates / Doors (Action)  35](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5xcrvu22c2yg)
+[Gates / Doors (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5xcrvu22c2yg)
 
-[End of Level Gates  37](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.a213edycx57f)
+[End of Level Gates](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.a213edycx57f)
 
-[Ledges / Shimmying  38](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.f8vu5vgpzz6)
+[Ledges / Shimmying](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.f8vu5vgpzz6)
 
-[Vines / Climbing Walls  39](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.cov6vkteuzw1)
+[Vines / Climbing Walls](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.cov6vkteuzw1)
 
-[Example Puzzle Rooms  40](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.vci0rdx9zuxa)
+[Example Puzzle Rooms](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.vci0rdx9zuxa)
 
-[Basic Platforming Concepts  40](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.oarqeu19zj3v)
+[Basic Platforming Concepts](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.oarqeu19zj3v)
 
-[Doing Our Part  51](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.kekwchgjr7a6)
+[Doing Our Part](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.kekwchgjr7a6)
 
-[Golem Holding Up a Lift / Door  56](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.ay9p99bzsi5w)
+[Golem Holding Up a Lift / Door](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.ay9p99bzsi5w)
 
-[A Box / Boulder Holding a Door Open  58](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.lqg81tfk6lek)
+[A Box / Boulder Holding a Door Open](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.lqg81tfk6lek)
 
-[Soul Beams A  61](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.zagg5xqq0ulu)
+[Soul Beams A](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.zagg5xqq0ulu)
 
-[Soul Beams B  63](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.canalcao6xpo)
+[Soul Beams B](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.canalcao6xpo)
 
-[Soul Beams C  66](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.t1bk24rvmyvt)
+[Soul Beams C](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.t1bk24rvmyvt)
 
 # Mechanic Overview
 
