@@ -42,7 +42,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Lifts (Action)](#Lifts)
 
-[Bridges (Action)](#Bridges-(Action))
+[Bridges (Action)](#Bridges-\(Action\))
 
 [Gates / Doors (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5xcrvu22c2yg)
 
