@@ -16,7 +16,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Overview](#Overview)
 
-[Step Pose (Blue Rune)](#Step-Pose)
+[Step Pose (Blue Rune)](#Step-Pose-%28-Blue-Rune-%29)
 
 [Rise Pose (Blue Rune)](#Rise-Pose)
 
@@ -44,29 +44,29 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Bridges (Action)](#Bridges-%28Action%29)
 
-[Gates / Doors (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5xcrvu22c2yg)
+[Gates / Doors (Action)](#Gates-/-Doors)
 
-[End of Level Gates](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.a213edycx57f)
+[End of Level Gates](#End-of-Level-Gates)
 
-[Ledges / Shimmying](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.f8vu5vgpzz6)
+[Ledges / Shimmying](#Ledges-/-Shimmying)
 
-[Vines / Climbing Walls](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.cov6vkteuzw1)
+[Vines / Climbing Walls](#Vines-/-Climbing-Walls)
 
-[Example Puzzle Rooms](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.vci0rdx9zuxa)
+[Example Puzzle Rooms](#Example-Puzzle-Rooms)
 
-[Basic Platforming Concepts](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.oarqeu19zj3v)
+[Basic Platforming Concepts](#Basic-Platforming-Concepts)
 
-[Doing Our Part](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.kekwchgjr7a6)
+[Doing Our Part](#Doing-Our-Part)
 
-[Golem Holding Up a Lift / Door](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.ay9p99bzsi5w)
+[Golem Holding Up a Lift / Door](#Golem-Holding-Up-a-Lift-/-Door)
 
-[A Box / Boulder Holding a Door Open](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.lqg81tfk6lek)
+[A Box / Boulder Holding a Door Open](#A-Box-/-Boulder-Holding-a-Door-Open)
 
-[Soul Beams A](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.zagg5xqq0ulu)
+[Soul Beams A](#Soul-Beams-A)
 
-[Soul Beams B](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.canalcao6xpo)
+[Soul Beams B](#Soul-Beams-B)
 
-[Soul Beams C](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.t1bk24rvmyvt)
+[Soul Beams C](Soul-Beam-C)
 
 # Mechanic Overview
 
