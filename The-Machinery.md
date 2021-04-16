@@ -88,115 +88,24 @@ Before we go into suggesting any puzzles, the actual capabilities of the Child a
 
   
 
-Button
-
-Action
-
-Left Stick
-
-/ WASD
-
-Movement.
-
-  
-
-The child will be moved through use of the left stick / WASD keys, depending on the controller in use.
-
-South Button / Spacebar
-
-Jump.
-
-  
-
-The child will jump at a set height, and be somewhat controllable in the air.
-
-  
-
-Jumping at a ledge will have the child hang from it. Pressing this input again while hanging will have the Child climb up the ledge.
-
-R1 /
-
-Shift Key
-
-Switch.
-
-  
-
-Holding this button will allow the player to instead control the Golem, having the Child switch automatically to an automated-following system.
-
-L1 / Q Key
-
-Wait.
-
-  
-
-Command the non-controlled party to wait in place until this is pressed again. While ‘Wait’ is on, even when you switch, your originally-controlled character will still wait. Must be toggled off intentionally.
-
-Left Stick Down / CTRL Key
-
-Crouch.
-
-  
-
-The Child crouches to get down into small spaces. Toggles.
-
-West Button
-
-/ Left Click
-
-Attack.
-
-  
-
-The child will swing a small attack that will probably only stun / daze / distract / etc most enemies.
-
-North Button / E Key
-
-Interact.
-
-  
-
-The child will pick something up / pull a lever / press a button / etc.
-
-  
-
-Whilst holding something, this button will cause the child to drop it.
+| Button | Action |
+| ------ | ------ |
+| Left Stick / WASD |  Movement.  The child will be moved through use of the left stick / WASD keys, depending on the controller in use. |
+| South Button / Spacebar | Jump.  The child will jump at a set height, and be somewhat controllable in the air.
+Jumping at a ledge will have the child hang from it. Pressing this input again while hanging will have the Child climb up the ledge. |
+| R1 / Shift Key | Switch.  Holding this button will allow the player to instead control the Golem, having the Child switch automatically to an automated-following system. |
+| L1 / Q Key | Wait.  Command the non-controlled party to wait in place until this is pressed again. While ‘Wait’ is on, even when you switch, your originally-controlled character will still wait. Must be toggled off intentionally. |
+| Left Stick Down / CTRL Key | Crouch. The Child crouches to get down into small spaces. Toggles. |
+| West Button / Left Click | Attack.  The child will swing a small attack that will probably only stun / daze / distract / etc most enemies. |
+| North Button / E Key | Interact.  The child will pick something up / pull a lever / press a button / etc. Whilst holding something, this button will cause the child to drop it. |
 
 ## Golem Capabilities
 
-  
-
-Button
-
-Action
-
-Left Stick
-
-/ WASD
-
-Movement.
-
-  
-
-The Golem will be moved in the same way, whilst controlled, when the L1 / Shift key are held.
-
-Left Stick Down / CTRL Key
-
-Crouch.
-
-  
-
-The Golem can also crouch. This lowers the position of it’s arms to make it easier for the Child to jump onto it / change the exact positioning of it’s arms to being lower to the ground for positioning purposes.
-
-Face Buttons / Arrow Keys
-
-Activate Current Runes
-
-  
-
-Outlined in the Runes section.
-
-  
+| Button | Action |
+| ------ | ------ |
+| Left Stick / WASD | Movement. The Golem will be moved in the same way, whilst controlled, when the L1 / Shift key are held. |
+| Left Stick Down / CTRL Key | Crouch. The Golem can also crouch. This lowers the position of it’s arms to make it easier for the Child to jump onto it / change the exact positioning of it’s arms to being lower to the ground for positioning purposes. |
+| Face Buttons / Arrow Keys | Activate Current Runes Outlined in the Runes section. |
 
 To summarize; The Golem has a set of runes it can hold at once (up to 4), each of which offer the Golem a different command. These commands can be input via the corresponding face buttons for each rune. The Runes, and their uses, will be what creates much of the puzzle gameplay.
 
