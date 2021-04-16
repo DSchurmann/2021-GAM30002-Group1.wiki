@@ -6,7 +6,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Mechanic Overview  2](#Mechanic-Overview)
 
-[Introduction  2](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.75tzsj7593u1)
+[Introduction  2](##Introduction)
 
 [Child Capabilities  3](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.w8po29ol6jfr)
 
