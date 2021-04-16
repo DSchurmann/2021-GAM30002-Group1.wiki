@@ -5,67 +5,36 @@ Golem Game Mechanic Discussion / Puzzle Ideas
   
 
 [Mechanic Overview](#Mechanic-Overview)
-
 [Introduction](#Introduction)
-
 [Child Capabilities](#Child-Capabilities)
-
 [Golem Capabilities](#Golem-Capabilities)
-
 [Golem Runes and Possibilities](#Golem-Runes-and-Possibilities)
-
 [Overview](#Overview)
-
 [Step Pose (Blue Rune)](#Step-Pose-Blue-Rune)
-
 [Rise Pose (Blue Rune)](#Rise-Pose-Blue-Rune)
-
 [T Pose (Blue Rune)](#T-Pose-Blue-Rune)
-
 [Smash (Red Rune)](#Smash-Red-Rune)
-
 [Lift / Drop (Red Rune)](#Lift--Drop-Red-Rune)
-
 [Eye Laser Rune (Blue Rune)](#Eye-Laser-Rune-Blue-Rune)
-
 [Leap Rune (Red Rune)](#Leap-Rune-Red-Rune)
-
 [Throw Rune (Yellow Rune)](#Throw-Rune-Yellow-Rune)
-
 [Soul Shield Rune (Blue)](#Soul-Shield-Rune-Blue)
-
 [Other Possible Puzzle Mechanic Tools](#Other-Possible-Puzzle-Mechanic-Tools)
-
 [Buttons / Levers (Trigger)](#Buttons--Levers-Trigger)
-
 [Soul Box / Crystals (Trigger)](#Soul-Box--Crystals-Trigger)
-
 [Lifts (Action)](#Lifts-Action)
-
 [Bridges (Action)](#Bridges-Action)
-
 [Gates / Doors (Action)](#Gates--Doors-Action)
-
 [End of Level Gates](#End-of-Level-Gates)
-
 [Ledges / Shimmying](#Ledges--Shimmying)
-
 [Vines / Climbing Walls](#Vines--Climbing-Walls)
-
 [Example Puzzle Rooms](#Example-Puzzle-Rooms)
-
 [Basic Platforming Concepts](#Basic-Platforming-Concepts)
-
 [Doing Our Part](#Doing-Our-Part)
-
 [Golem Holding Up a Lift / Door](#Golem-Holding-Up-a-Lift--Door)
-
 [A Box / Boulder Holding a Door Open](#A-Box--Boulder-Holding-a-Door-Open)
-
 [Soul Beams A](#Soul-Beams-A)
-
 [Soul Beams B](#Soul-Beams-B)
-
 [Soul Beams C](Soul-Beam-C)
 
 # Mechanic Overview
