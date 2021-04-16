@@ -16,7 +16,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Overview](#Overview)
 
-[Step Pose (Blue Rune)](#Step-Pose-%28-Blue-Rune-%29)
+[Step Pose (Blue Rune)](#Step-Pose-%28Blue-Rune%29)
 
 [Rise Pose (Blue Rune)](#Rise-Pose)
 
