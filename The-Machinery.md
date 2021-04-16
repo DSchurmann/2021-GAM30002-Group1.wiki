@@ -24,25 +24,25 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Smash (Red Rune)](#Smash)
 
-[Lift / Drop (Red Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.7tk48hbidzl2)
+[Lift / Drop (Red Rune)](#Lift-/-Drop)
 
-[Eye Laser Rune (Blue Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.3fqbsapy5s0e)
+[Eye Laser Rune (Blue Rune)](#Eye-Laser-Rune)
 
-[Leap Rune (Red Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.1s4xn5gdhi6a)
+[Leap Rune (Red Rune)](#Leap-Rune)
 
-[Throw Rune (Yellow Rune)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.9ixwg5a8t6nv)
+[Throw Rune (Yellow Rune)](#Throw-Rune)
 
-[Soul Shield Rune (Blue)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.jl8x49m7jghg)
+[Soul Shield Rune (Blue)](#Soul-Shield-Rune)
 
-[Other Possible Puzzle Mechanic Tools](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5f64uy5kuy7z)
+[Other Possible Puzzle Mechanic Tools](#Other-Possible-Puzzle-Mechanic-Tools)
 
-[Buttons / Levers (Trigger)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5jwqs0fzpie2)
+[Buttons / Levers (Trigger)](#Buttons-/-Levers)
 
-[Soul Box / Crystals (Trigger)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.x0k8ewyydrom)
+[Soul Box / Crystals (Trigger)](#Soul-Box-/-Crystals)
 
-[Lifts (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.24amnbue0vh8)
+[Lifts (Action)](#Lifts)
 
-[Bridges (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.uedjvdxg9b47)
+[Bridges (Action)](#Bridges-(Action))
 
 [Gates / Doors (Action)](https://docs.google.com/document/d/12bDxhMz0EiEeAZdVoWkXVMLntVf26qaN6UVg06GOj04/edit#heading=h.5xcrvu22c2yg)
 
