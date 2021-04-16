@@ -16,41 +16,41 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Overview](#Overview)
 
-[Step Pose (Blue Rune)](#Step-Pose-%28Blue-Rune%29)
+[Step Pose (Blue Rune)](#Step-Pose-Blue-Rune)
 
-[Rise Pose (Blue Rune)](#Rise-Pose)
+[Rise Pose (Blue Rune)](#Rise-Pose-Blue-Rune)
 
-[T Pose (Blue Rune)](#T-Pose)
+[T Pose (Blue Rune)](#T-Pose-Blue-Rune)
 
-[Smash (Red Rune)](#Smash)
+[Smash (Red Rune)](#Smash-Red-Rune)
 
-[Lift / Drop (Red Rune)](#Lift-/-Drop)
+[Lift / Drop (Red Rune)](#Lift--Drop-Red-Rune)
 
-[Eye Laser Rune (Blue Rune)](#Eye-Laser-Rune)
+[Eye Laser Rune (Blue Rune)](#Eye-Laser-Rune-Blue-Rune)
 
-[Leap Rune (Red Rune)](#Leap-Rune)
+[Leap Rune (Red Rune)](#Leap-Rune-Red-Rune)
 
-[Throw Rune (Yellow Rune)](#Throw-Rune)
+[Throw Rune (Yellow Rune)](#Throw-Rune-Yellow-Rune)
 
-[Soul Shield Rune (Blue)](#Soul-Shield-Rune)
+[Soul Shield Rune (Blue)](#Soul-Shield-Rune-Blue)
 
 [Other Possible Puzzle Mechanic Tools](#Other-Possible-Puzzle-Mechanic-Tools)
 
-[Buttons / Levers (Trigger)](#Buttons-/-Levers)
+[Buttons / Levers (Trigger)](#Buttons--Levers-Trigger)
 
-[Soul Box / Crystals (Trigger)](#Soul-Box-/-Crystals)
+[Soul Box / Crystals (Trigger)](#Soul-Box--Crystals-Trigger)
 
-[Lifts (Action)](#Lifts)
+[Lifts (Action)](#Lifts-Action)
 
-[Bridges (Action)](#Bridges-%28Action%29)
+[Bridges (Action)](#Bridges-Action)
 
-[Gates / Doors (Action)](#Gates-/-Doors)
+[Gates / Doors (Action)](#Gates--Doors-Action)
 
 [End of Level Gates](#End-of-Level-Gates)
 
-[Ledges / Shimmying](#Ledges-/-Shimmying)
+[Ledges / Shimmying](#Ledges--Shimmying)
 
-[Vines / Climbing Walls](#Vines-/-Climbing-Walls)
+[Vines / Climbing Walls](#Vines--Climbing-Walls)
 
 [Example Puzzle Rooms](#Example-Puzzle-Rooms)
 
@@ -58,9 +58,9 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 [Doing Our Part](#Doing-Our-Part)
 
-[Golem Holding Up a Lift / Door](#Golem-Holding-Up-a-Lift-/-Door)
+[Golem Holding Up a Lift / Door](#Golem-Holding-Up-a-Lift--Door)
 
-[A Box / Boulder Holding a Door Open](#A-Box-/-Boulder-Holding-a-Door-Open)
+[A Box / Boulder Holding a Door Open](#A-Box--Boulder-Holding-a-Door-Open)
 
 [Soul Beams A](#Soul-Beams-A)
 
