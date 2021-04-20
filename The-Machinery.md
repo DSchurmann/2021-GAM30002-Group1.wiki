@@ -4,69 +4,69 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
   
 
-[Mechanic Overview](#Mechanic-Overview)
+* [Mechanic Overview](#Mechanic-Overview)
 
-[Introduction](#Introduction)
+* [Introduction](#Introduction)
 
-[Child Capabilities](#Child-Capabilities)
+* [Child Capabilities](#Child-Capabilities)
 
-[Golem Capabilities](#Golem-Capabilities)
+* [Golem Capabilities](#Golem-Capabilities)
 
-[Golem Runes and Possibilities](#Golem-Runes-and-Possibilities)
+* [Golem Runes and Possibilities](#Golem-Runes-and-Possibilities)
 
-[Overview](#Overview)
+* [Overview](#Overview)
 
-[Step Pose (Blue Rune)](#Step-Pose-Blue-Rune)
+* [Step Pose (Blue Rune)](#Step-Pose-Blue-Rune)
 
-[Rise Pose (Blue Rune)](#Rise-Pose-Blue-Rune)
+* [Rise Pose (Blue Rune)](#Rise-Pose-Blue-Rune)
 
-[T Pose (Blue Rune)](#T-Pose-Blue-Rune)
+* [T Pose (Blue Rune)](#T-Pose-Blue-Rune)
 
-[Smash (Red Rune)](#Smash-Red-Rune)
+* [Smash (Red Rune)](#Smash-Red-Rune)
 
-[Lift / Drop (Red Rune)](#Lift--Drop-Red-Rune)
-'
-[Eye Laser Rune (Blue Rune)](#Eye-Laser-Rune-Blue-Rune)
+* [Lift / Drop (Red Rune)](#Lift--Drop-Red-Rune)
 
-[Leap Rune (Red Rune)](#Leap-Rune-Red-Rune)
+* [Eye Laser Rune (Blue Rune)](#Eye-Laser-Rune-Blue-Rune)
 
-[Throw Rune (Yellow Rune)](#Throw-Rune-Yellow-Rune)
+* [Leap Rune (Red Rune)](#Leap-Rune-Red-Rune)
 
-[Soul Shield Rune (Blue)](#Soul-Shield-Rune-Blue)
+* [Throw Rune (Yellow Rune)](#Throw-Rune-Yellow-Rune)
 
-[Other Possible Puzzle Mechanic Tools](#Other-Possible-Puzzle-Mechanic-Tools)
+* [Soul Shield Rune (Blue)](#Soul-Shield-Rune-Blue)
 
-[Buttons / Levers (Trigger)](#Buttons--Levers-Trigger)
+* [Other Possible Puzzle Mechanic Tools](#Other-Possible-Puzzle-Mechanic-Tools)
 
-[Soul Box / Crystals (Trigger)](#Soul-Box--Crystals-Trigger)
+* [Buttons / Levers (Trigger)](#Buttons--Levers-Trigger)
 
-[Lifts (Action)](#Lifts-Action)
+* [Soul Box / Crystals (Trigger)](#Soul-Box--Crystals-Trigger)
 
-[Bridges (Action)](#Bridges-Action)
+* [Lifts (Action)](#Lifts-Action)
 
-[Gates / Doors (Action)](#Gates--Doors-Action)
+* [Bridges (Action)](#Bridges-Action)
 
-[End of Level Gates](#End-of-Level-Gates)
+* [Gates / Doors (Action)](#Gates--Doors-Action)
 
-[Ledges / Shimmying](#Ledges--Shimmying)
+* [End of Level Gates](#End-of-Level-Gates)
 
-[Vines / Climbing Walls](#Vines--Climbing-Walls)
+* [Ledges / Shimmying](#Ledges--Shimmying)
 
-[Example Puzzle Rooms](#Example-Puzzle-Rooms)
+* [Vines / Climbing Walls](#Vines--Climbing-Walls)
 
-[Basic Platforming Concepts](#Basic-Platforming-Concepts)
+* [Example Puzzle Rooms](#Example-Puzzle-Rooms)
 
-[Doing Our Part](#Doing-Our-Part)
+* [Basic Platforming Concepts](#Basic-Platforming-Concepts)
 
-[Golem Holding Up a Lift / Door](#Golem-Holding-Up-a-Lift--Door)
+* [Doing Our Part](#Doing-Our-Part)
 
-[A Box / Boulder Holding a Door Open](#A-Box--Boulder-Holding-a-Door-Open)
+* [Golem Holding Up a Lift / Door](#Golem-Holding-Up-a-Lift--Door)
 
-[Soul Beams A](#Soul-Beams-A)
+* [A Box / Boulder Holding a Door Open](#A-Box--Boulder-Holding-a-Door-Open)
 
-[Soul Beams B](#Soul-Beams-B)
+* [Soul Beams A](#Soul-Beams-A)
 
-[Soul Beams C](Soul-Beam-C)
+* [Soul Beams B](#Soul-Beams-B)
+
+* [Soul Beams C](Soul-Beam-C)
 
 
 ***
