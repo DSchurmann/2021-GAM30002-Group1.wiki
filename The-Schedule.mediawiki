@@ -1,0 +1,764 @@
+{|
+!Task ID
+!Task Description
+!Dependent Upon
+!Department(s)
+!Time EST (Days)
+!Start Date
+!Due Date
+!Additional Info
+|----
+!1
+!colspan="7"|Initiation
+|----
+|1.1
+|Initial Setup (Member Skills Identified/Group Formed)
+|
+|All Departments
+|1
+|05/03/21
+|05/03/21
+|Member Skills Identified/Group Formed
+|----
+|1.2
+|Communication Setup
+|1.1
+|All Departments
+|1
+|05/03/21
+|05/03/21
+|
+|----
+|1.2.1
+|  Discord
+|
+|All Departments
+|
+|
+|
+|
+|----
+|1.2.2
+|  Email
+|
+|All Departments
+|
+|
+|
+|
+|----
+|1.2.3
+|Availabilities/Contact Detail Spreadsheet
+|
+|All Departments
+|
+|
+|
+|
+|----
+|1.2.4
+|  Trello
+|
+|All Departments
+|
+|
+|
+|
+|----
+|1.3
+|File Sharing Systems
+|1.2
+|All Departments
+|1
+|05/03/21
+|05/03/21
+|
+|----
+|1.3.1
+|  Google Drive
+|
+|All Departments
+|
+|
+|
+|
+|----
+|1.3.2
+|  GitHub
+|
+|All Departments
+|
+|
+|
+|
+|----
+|1.4
+|Member Roles Defined
+|1.2 &amp; 1.3
+|All Departments
+|1
+|05/03/21
+|05/03/21
+|
+|----
+!2
+!colspan="7"|Planning
+|----
+|2.1
+|Game Idea Generation
+|1.4
+|All Departments
+|1
+|12/03/21
+|12/03/21
+|
+|----
+|2.1.1
+|  Game/Mechanic References
+|
+|
+|
+|
+|
+|
+|----
+|2.1.2
+|  Possible Art Styles
+|
+|
+|
+|
+|
+|
+|----
+|2.1.3
+|  Narrative Ideation
+|
+|
+|
+|
+|
+|
+|----
+|2.2
+|Refining Game Ideas for Pitch Presentation
+|2.1
+|All Departments
+|5
+|12/03/21
+|17/03/21
+|
+|----
+|2.2.1
+|  Further Discussion on Game Mechanics
+|
+|
+|
+|
+|
+|
+|----
+|2.2.2
+|  Further Discussion on Art Styles
+|
+|
+|
+|
+|
+|
+|----
+|2.2.3
+|  Further Discussion on Narrative
+|
+|
+|
+|
+|
+|
+|----
+|2.3
+|Presenting the Pitch
+|2.2
+|
+|1
+|18/03/21
+|18/03/21
+|
+|----
+|2.4
+|Feedback on the Pitch &amp; Game Decision
+|2.3
+|All Departments
+|1
+|19/03/21
+|19/03/21
+|
+|----
+|2.5
+|Defining Sole Game Idea Further
+|2.4
+|All Departments
+|9
+|19/03/21
+|28/03/21
+|
+|----
+|2.5.1
+|  Game Mechanics
+|
+|Design
+|
+|
+|
+|
+|----
+|2.5.2
+|  Art Direction
+|
+|Art
+|
+|
+|
+|
+|----
+|2.5.3
+|  Narrative
+|
+|Narrative
+|
+|
+|
+|
+|----
+|2.6
+|Edited Pitch Presentation Handed in
+|2.5
+|All Departments
+|1
+|28/03/21
+|28/03/21
+|
+|----
+|2.7
+|Scope
+|2.6
+|All Departments
+|1
+|28/03/21
+|28/03/21
+|
+|----
+|2.8
+|Programming Research for Mechanics
+|2.6
+|Programming
+|28
+|28/03/21
+|25/04/21
+|
+|----
+|2.9
+|Narrative Beats Outlined
+|2.6
+|Narrative
+|33
+|28/03/21
+|30/04/21
+|Understanding the world of the game. The motivations of the protag's and 'enemies'. 
+|----
+|2.10
+|Puzzle Design
+|2.6
+|Design
+|47
+|28/03/21
+|14/05/21
+|
+|----
+|2.11
+|Preliminary Level Design
+|2.6
+|Design
+|47
+|28/03/21
+|14/05/21
+|
+|----
+|2.12
+|Rough Audio Asset List
+|2.9, 2.10, 2.11
+|Audio
+|21
+|22/04/21
+|14/05/21
+|A preliminary list of all the possible sounds and music needed 
+|----
+|2.13
+|Concept Art
+|2.6
+|Art
+|47
+|28/03/21
+|14/05/21
+|Concept art for the different characters, environments and HUD/UI (Including Menu etc)
+|----
+|2.13.1
+|  Characters
+|
+|
+|33
+|28/03/21
+|30/04/21
+|Protagonists and Enemies
+|----
+|2.13.2
+|Environments
+|
+|
+|7
+|01/05/21
+|08/05/21
+|Something like a moodboard of a large arrangement of environments for diff locations &amp; level mechanics
+|----
+|2.13.3
+|  UI/HUD/Menu's
+|
+|
+|6
+|09/05/21
+|14/05/21
+|
+|----
+!3
+!colspan="7"|Prototyping Production
+|----
+|3.1
+|Narrative Design Completed
+|2.9, 2.11
+|Narrative
+|31
+|30/04/21
+|31/05/21
+|
+|----
+|3.2
+|Mechanics/Movement Prototyping
+|2.8, 2.11
+|Programming
+|36
+|25/04/21
+|31/05/21
+|
+|----
+|3.2.1
+|  Characters 
+|2.10, 2.11
+|
+|36
+|25/04/21
+|31/05/21
+|All character actions (walking, throwing, running, posing etc), camera angle.
+|----
+|3.2.2
+|  Puzzle Mechanisms
+|2.10, 2.11
+|
+|16
+|15/05/21
+|31/05/21
+|Levers, buttons, lifts, platforms, lasers etc
+|----
+|3.2.3
+|  Puzzle Win/Lose conditions
+|2.10, 2.11
+|
+|16
+|15/05/21
+|31/05/21
+|Win conditions, kill box 
+|----
+|3.2.4
+|  Enemies
+|2.9, 2.10, 2.11
+|
+|6
+|25/04/21
+|31/05/21
+|AI, animations, nav mesh, detecting the characters etc
+|----
+|3.3
+|VFX research and basic implementation
+|2.6, 2.11, 2.12
+|Art &amp; Prog
+|16
+|15/05/21
+|31/05/21
+|Research on VFX's to see what we could add and have a basic implementation of it in the game.
+|----
+|3.4
+|White/grey boxing of Levels/puzzles
+|2.10, 2.11, 3.1, 3.2.2, 3.2.3
+|Design (Poss Prog)
+|14
+|01/06/21
+|15/06/21
+|Testing the puzzles &amp; gathering feedback for possible puzzle adjustments. Placement for 3D assets.
+|----
+|3.5
+|Audio Asset List Finalised
+|2.12, 3.2
+|Audio
+|
+|ASAP (?)
+|ASAP (?)
+|A list of all the sounds and music we need. (What sound happens when X thing is interacted with etc) Stingers?
+|----
+|3.6
+|Implementation of prototype music &amp; sounds
+|2.6
+|Audio
+|
+|(?)
+|(?)
+|Putting prototype sounds and music in to get a grasp of the game's feel.
+|----
+!4
+!colspan="7"|Production
+|----
+|4.1
+|3D Modeling
+|2.13
+|Art
+|30
+|01/05/21
+|31/05/21
+|
+|----
+|4.1.1
+|  Characters/Enemies
+|2.13.1
+|
+|21
+|01/05/21
+|22/05/21
+|
+|----
+|4.1.2
+|  Environment including Puzzle Mechanisms
+|2.13.2
+|
+|22
+|09/05/21
+|31/05/21
+|
+|----
+|4.2
+|3D Animation
+|2.9, 4.1
+|Art
+|30
+|23/05/21
+|22/06/21
+|Once a 3D animation is completed we can straight away put it in Unity. ID: 4.3 date is so we keep on track.
+|----
+|4.2.1
+|  Characters/Enemies
+|4.1.1
+|
+|21
+|23/05/21
+|13/06/21
+|
+|----
+|4.2.2
+|  Environment including Puzzle Mechanisms
+|4.1.2
+|
+|21
+|01/06/21
+|22/06/21
+|
+|----
+|4.3
+|Implementing 3D assets into Unity
+|4.2
+|Art &amp; Prog
+|1
+|22/06/21
+|22/06/21
+|Working with the programmers to get the finalised models working with the mechanics and animation.
+|----
+|
+|2 Week Buffer for the 3D Assets
+|
+|
+|
+|
+|
+|(If needed)
+|----
+|4.4
+|Mechanics/Movement Programming Polished
+|3.1
+|Programming
+|27
+|23/06/21
+|20/07/21
+|Dates on specific tasks (like character est. comp time: 13/06/21) will be earlier that what's shown here.
+|----
+|4.4.1
+|  Characters 
+|3.1.1, 4.1.1
+|
+|
+|
+|
+|All character actions (walking, throwing, running, posing etc), camera angle.
+|----
+|4.4.2
+|  Puzzle Mechanisms
+|3.1.2, 4.1.2
+|
+|
+|
+|
+|Levers, buttons, lifts, platforms, lasers etc
+|----
+|4.4.3
+|  Puzzle Win/Lose conditions
+|3.1.3
+|
+|
+|
+|
+|Win conditions, kill box 
+|----
+|4.4.4
+|  Enemies
+|4.1.1
+|
+|
+|
+|
+|AI, animations, nav mesh, detecting the characters etc
+|----
+|
+|1 Week Buffer for the Mechanics/Movement Programming
+|
+|
+|
+|
+|
+|(If needed)
+|----
+|4.5
+|VFX Creation and Implementation
+|3.2
+|Art &amp; Prog
+|27
+|23/06/21
+|20/07/21
+|
+|----
+|4.6
+|2D Art Assets
+|2.13.3
+|Art
+|27
+|23/06/21
+|20/07/21
+|
+|----
+|4.6.1
+|  HUD/UI/Menu's Creation &amp; Implementation
+|
+|
+|27
+|23/06/21
+|20/07/21
+|
+|----
+|4.7
+|UI/HUD/Menu's Programming
+|4.6
+|Programming
+|6
+|21/07/21
+|26/07/21
+|
+|----
+|4.8
+|Feedback on Music and SFX
+|
+|All Departments
+|
+|(?)
+|(?)
+|
+|----
+|4.9
+|Implementation of Music and SFX
+|
+|Programmers
+|
+|(?)
+|01/08/21 (?)
+|
+|----
+!5
+!colspan="7"|Post-Production
+|----
+|5.1
+|Internal Playthrough
+|4.9
+|All Departments
+|5
+|02/08/21
+|06/08/21
+|
+|----
+|5.1.1
+|  Feedback
+|
+|
+|2
+|07/08/21
+|08/08/21
+|
+|----
+|5.1.2
+|  Feedback Implementation
+|
+|
+|2
+|07/08/21
+|08/08/21
+|
+|----
+|5.2
+|Week 1 QA &amp; Feedback
+|5.1
+|All Departments
+|5
+|09/08/21
+|13/08/21
+|
+|----
+|5.2.1
+|  Implementing Feedback
+|
+|
+|2
+|14/08/21
+|15/08/21
+|
+|----
+|5.2.2
+|  Bug Fixing
+|
+|
+|2
+|14/08/21
+|15/08/21
+|
+|----
+|5.3
+|Week 2 QA &amp; Feedback
+|5.2
+|All Departments
+|5
+|16/08/21
+|20/08/21
+|
+|----
+|5.3.1
+|  Implementing Feedback
+|
+|
+|2
+|21/08/21
+|22/08/21
+|
+|----
+|5.3.2
+|  Bug Fixing
+|
+|
+|2
+|21/08/21
+|22/08/21
+|
+|----
+|5.4
+|Week 3 QA &amp; Feedback
+|5.3
+|All Departments
+|5
+|23/08/21
+|27/08/21
+|
+|----
+|5.4.1
+|  Implementing Feedback
+|
+|
+|2
+|28/08/21
+|29/08/21
+|
+|----
+|5.4.2
+|  Bug Fixing
+|
+|
+|2
+|28/08/21
+|29/08/21
+|
+|----
+|5.5
+|Week 4 QA &amp; Feedback
+|5.4
+|All Departments
+|5
+|30/08/21
+|03/09/21
+|
+|----
+|5.5.1
+|  Implementing Feedback
+|
+|
+|2
+|04/09/21
+|05/09/21
+|
+|----
+|5.5.2
+|  Bug Fixing
+|
+|
+|2
+|04/09/21
+|05/09/21
+|
+|----
+|
+|1 month buffer (2 weeks if other buffers are used)
+|
+|
+|
+|
+|
+|WBS designed for 1 month buffer. This is for any backlog work &amp; external factors that may delay work. 
+|----
+|5.6
+|Present at PAX
+|5.5
+|All Departments
+|3
+|8/10/21
+|10/10/21
+|
+|----
+|}
