@@ -1,6 +1,6 @@
 <h1>My Friend, The Golem: Schedule</h1>
 
-{|
+{|class="wikitable"
 |Task ID
 |Tasks
 |Dependent Upon
@@ -9,9 +9,25 @@
 |Time EST (Days)
 |Start Date
 |Due Date
+|Week 1
+|Week 2
+|Week 3
+|Week 4
+|Week 5
+|Week 6
+|Week 7
+|Week 8
+|Week 9
+|Week 10
+|Week 11
+|Week 12
+|Week 13
+|Week 14
+|Week 15
+|Week 16
 |----
 |1
-|colspan="7"|Initiation
+|colspan="23"|Initiation
 |----
 |1.1
 |Initial Setup (Member Skills Identified/Group Formed)
@@ -21,6 +37,22 @@
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|	 
+|
+|	 
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.2
 |Communication Setup
@@ -29,22 +61,70 @@
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.2.1
-|Discord
+|    Discord
 |
 |All Departments
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.2.2
-|Email
+|    Email
 |
 |All Departments
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.2.3
 |Availabilities/Contact Detail Spreadsheet
@@ -53,14 +133,46 @@
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.2.4
-|Trello
+|    Trello
 |
 |All Departments
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.3
 |File Sharing Systems
@@ -69,22 +181,70 @@
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.3.1
-|Google Drive
+|    Google Drive
 |
 |All Departments
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.3.2
-|GitHub
+|    GitHub
 |
 |All Departments
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |1.4
 |Member Roles Defined
@@ -93,9 +253,25 @@
 |1
 |5/03/2021
 |5/03/2021
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2
-|colspan="7"|Planning
+|colspan="23"Planning
 |----
 |2.1
 |Game Idea Generation
@@ -105,30 +281,94 @@
 |1
 |12/03/2021
 |12/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.1.1
-|Game/Mechanic References
+|    Game/Mechanic References
 |
 |All Departments
 |1
 |12/03/2021
 |12/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.1.2
-|Possible Art Styles
+|    Possible Art Styles
 |
 |All Departments
 |1
 |12/03/2021
 |12/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.1.3
-|Narrative Ideation
+|    Narrative Ideation
 |
 |All Departments
 |1
 |12/03/2021
 |12/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.2
 |Refining Game Ideas for Pitch Presentation
@@ -137,30 +377,94 @@
 |5
 |12/03/2021
 |17/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.2.1
-|Further Discussion on Game Mechanics
+|    Further Discussion on Game Mechanics
 |
 |All Departments
 |5
 |12/03/2021
 |17/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.2.2
-|Further Discussion on Art Styles
+|    Further Discussion on Art Styles
 |
 |All Departments
 |5
 |12/03/2021
 |17/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.2.3
-|Further Discussion on Narrative
+|    Further Discussion on Narrative
 |
 |All Departments
 |5
 |12/03/2021
 |17/03/2021
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.3
 |Presenting the Pitch
@@ -169,6 +473,22 @@
 |1
 |18/03/2021
 |18/03/2021
+|
+|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.4
 |Feedback on the Pitch &amp; Game Decision
@@ -177,6 +497,22 @@
 |1
 |19/03/2021
 |19/03/2021
+|
+|
+|style="background-color:#ffd966;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.5
 |Defining Sole Game Idea Further
@@ -185,30 +521,94 @@
 |9
 |19/03/2021
 |28/03/2021
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.5.1
-|Game Mechanics
+|    Game Mechanics
 |
 |Design &amp; Prog
 |9
 |19/03/2021
 |28/03/2021
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.5.2
-|Art Direction
+|    Art Direction
 |
 |Art
 |9
 |19/03/2021
 |28/03/2021
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.5.3
-|Narrative
+|    Narrative
 |
 |Narrative
 |9
 |19/03/2021
 |28/03/2021
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.6
 |Edited Pitch Presentation Handed in
@@ -217,6 +617,22 @@
 |1
 |28/03/2021
 |28/03/2021
+|
+|
+|
+|style="background-color:#ffd966;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.7
 |Scope
@@ -225,6 +641,22 @@
 |1
 |28/03/2021
 |28/03/2021
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.8
 |Programming Research for Mechanics
@@ -233,6 +665,22 @@
 |28
 |28/03/2021
 |25/04/2021
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.9
 |Narrative Beats Outlined
@@ -241,6 +689,22 @@
 |33
 |28/03/2021
 |30/04/2021
+|
+|
+|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|
+|
+|
+|
+|
+|
+|
+|
 |----
 |2.1
 |Puzzle Design
@@ -249,6 +713,22 @@
 |47
 |28/03/2021
 |14/05/2021
+|
+|
+|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|
+|
+|
+|
+|
 |----
 |2.11
 |Preliminary Level Design
@@ -257,6 +737,22 @@
 |47
 |28/03/2021
 |14/05/2021
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
 |----
 |2.12
 |Concept Art
@@ -265,30 +761,94 @@
 |47
 |28/03/2021
 |14/05/2021
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
 |----
 |2.12.1
-|Characters
+|    Characters
 |
 |Art
 |33
 |28/03/2021
 |30/04/2021
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
 |----
 |2.12.2
-|Environments
+|    Environments
 |
 |Art
 |7
 |1/05/2021
 |8/05/2021
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
+|
 |----
 |2.12.3
-|UI/HUD/Menu's
+|    UI/HUD/Menu's
 |
 |Art
 |6
 |9/05/2021
 |14/05/2021
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
 |----
 |2.13
 |Rough Audio Asset List
@@ -297,9 +857,25 @@
 |21
 |22/04/2021
 |14/05/2021
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
+|
 |----
 |3
-|colspan="7"|Prototyping Production
+|colspan="23"|Prototyping Production
 |----
 |3.1
 |Narrative Design Completed
@@ -309,6 +885,22 @@
 |31
 |30/04/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|
+|
 |----
 |3.2
 |Mechanics/Movement Prototyping
@@ -317,38 +909,118 @@
 |36
 |25/04/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |3.2.1
-|Characters
+|    Characters
 |2.10, 2.11
 |Programming
 |36
 |25/04/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |3.2.2
-|Enemies
+|    Enemies
 |2.9, 2.10, 2.11
 |Programming
 |36
 |25/04/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |3.2.3
-|Puzzle Mechanisms
+|    Puzzle Mechanisms
 |2.10, 2.11
 |Programming
 |16
 |15/05/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |3.2.4
-|Puzzle Win/Lose conditions
+|    Puzzle Win/Lose conditions
 |2.10, 2.11
 |Programming
 |16
 |15/05/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |3.3
 |VFX research and basic implementation
@@ -357,6 +1029,22 @@
 |16
 |15/05/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |3.4
 |White/grey boxing of Levels/puzzles
@@ -365,9 +1053,25 @@
 |14
 |1/06/2021
 |15/06/2021
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
+|style="background-color:#ffd966;"|
 |----
 |4
-|colspan="7"|Production
+|colspan="23"|Production
 |----
 |4.1
 |3D Modeling
@@ -377,6 +1081,22 @@
 |30
 |1/05/2021
 |31/05/2021
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |4.1.1
 |Characters/Enemies
@@ -385,13 +1105,45 @@
 |21
 |1/05/2021
 |22/05/2021
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
+|
+|
 |----
 |4.1.2
-|Environment including Puzzle Mechanisms
+|    Environment including Puzzle Mechanisms
 |2.13.2
 |Art
 |22
 |9/05/2021
 |31/05/2021
+|
+|
+|
+|
+|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|style="background-color:#6fa8dc;"|
+|
+|
 |----
 |}
