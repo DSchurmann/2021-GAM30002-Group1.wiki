@@ -1,13 +1,15 @@
-| Name     | Primary Role             | Secondary Role    |
-| -------- | ------------------------ | ----------------- |
-| Bert     | Programmer               |                   |
-| Daniel C | Programmer               | Design (Gameplay) |
-| Daniel S | Programmer               |                   |
-| Darcie   | Lead Artist              |                   |
-| Jake     | Animation & 3D Modelling | Design            |
-| Joe      | Producer                 | Narrative         |
-| Jordan   | Creative Director        | Design (Level/UI) |
-| Matt     | Programmer               | Artist            |
+| Name     | Primary Role                      | Secondary Role    |
+| -------- | --------------------------------- | ----------------- |
+| Bert     | Programmer                        |                   |
+| Daniel C | Programmer                        | Design (Gameplay) |
+| Daniel S | Programmer                        |                   |
+| Darcie   | Lead Artist                       |                   |
+| Jake     | Animation & 3D Modelling          | Design            |
+| Joe      | Producer                          | Narrative         |
+| Jordan   | Creative Director                 | Design (Level/UI) |
+| Matt     | 3D Environmental & General Artist | Artist            |
+| Sara     | Artist                            |                   |
+| Nick     | Composer                          |                   |
 
 ### Roles and Responsibilities
 #### Member: Joe        Roles: Producer & Narrative
