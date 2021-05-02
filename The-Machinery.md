@@ -10,6 +10,8 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Character Mechanics](#Character-Mechanics)
 
+* [Character Mechanics Detail](#Character-Mechanics-Detail)
+
 * [Child Capabilities](#Child-Capabilities)
 
 * [Golem Capabilities](#Golem-Capabilities)
@@ -176,7 +178,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 * Misc platforming mechanics
 * Gathering small & large target objects
 
-#### Character Mechanics
+#### Character Mechanics Detail
 * Inventory
 * Stats
 * Controller support
