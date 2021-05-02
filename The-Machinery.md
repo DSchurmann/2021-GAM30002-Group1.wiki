@@ -6,6 +6,8 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Software Structure](#Software-Structure)
 
+* [Game Mechanics](#Game-Mechanics)
+
 * [Introduction](#Introduction)
 
 * [Child Capabilities](#Child-Capabilities)
