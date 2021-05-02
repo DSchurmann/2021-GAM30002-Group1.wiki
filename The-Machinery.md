@@ -18,7 +18,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Rune System](#Rune-System)
 
-* [Golem Moves Examples](#Golem Moves Examples)
+* [Golem Moves Examples](#Golem-Moves-Examples)
 
 
 ***
