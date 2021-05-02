@@ -201,9 +201,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 * Press a button to activate its corresponding move.
 * Double tap to mirror the pose or action.
 
-# Mechanic Overview
-
-## Introduction
+## Character Mechanics
 
 The game will have the player control two characters, referred to as ‘The Golem’ and ‘The Child’, and have to use them both to complete puzzles and clear levels as the story progresses.  
 
