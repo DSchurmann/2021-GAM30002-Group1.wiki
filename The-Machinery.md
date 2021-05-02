@@ -16,7 +16,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Golem Capabilities](#Golem-Capabilities)
 
-* [Gem/Rune System](#Rune System)
+* [Rune System](#Rune System)
 
 * [Step Pose (Blue Rune)](#Step-Pose-Blue-Rune)
 
