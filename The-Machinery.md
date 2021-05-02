@@ -68,7 +68,6 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Soul Beams B](#Soul-Beams-B)
 
-* [Soul Beams C](Soul-Beam-C)
 
 
 ***
@@ -710,7 +709,3 @@ Before activating the shield.
 ![](https://lh6.googleusercontent.com/DtzEDu32RKJTH9ZG3E8L5mEhqdwP2s9RdaKKX2p_PFxXZSaJllfLFxsOZNgJa98Taa1O5tf11tRmX2q2c5bs_fj7TKg2Dy3Y9DWtvi63N_yUlY7pWTXIzHdwfy77lQqBNFQ0OFp-)
 
 The bridge extends, the gate lifts, the Child can proceed.
-
-## Soul Beams C
-
-<A final puzzle revolving around the Golem’s own ability to create a soul beam to be manipulated with mirrors here.>
