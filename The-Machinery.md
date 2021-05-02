@@ -8,7 +8,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Game Mechanics](#Game-Mechanics)
 
-* [Introduction](#Introduction)
+* [Character Mechanics](#Character-Mechanics)
 
 * [Child Capabilities](#Child-Capabilities)
 
