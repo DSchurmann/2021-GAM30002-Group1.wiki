@@ -2,10 +2,10 @@
  
 ### Schedule Key
  
-### Milestones
+#### Milestones
 The milestones are highlighted with the Yellow color which represents the major events during the progress of the project. The schedule (which is reflecting the remaining weeks of semester 1), depicts the milestones which consist of assignment due dates and specific completion of tasks which are required to complete a number of other major tasks. 
  
-### Schedule Information
+#### Schedule Information
 The schedule we have created lists of estimated tasks, departments, dependencies, day estimation, start and end dates, deliverables and a gantt chart in order to grant the team a clear idea for when the game should be completed and what needs to be done to reach the end goal.
  
 To give a clearer idea of when specific tasks should be started they’ve been split up into 4 phases;
