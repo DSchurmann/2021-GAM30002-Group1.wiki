@@ -178,7 +178,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 * Misc platforming mechanics
 * Gathering small & large target objects
 
-#### Character Mechanics Detail
+#### Character Mechanics
 * Inventory
 * Stats
 * Controller support
@@ -203,7 +203,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 * Press a button to activate its corresponding move.
 * Double tap to mirror the pose or action.
 
-## Character Mechanics
+## Character Mechanics Detail
 
 The game will have the player control two characters, referred to as ‘The Golem’ and ‘The Child’, and have to use them both to complete puzzles and clear levels as the story progresses.  
 
@@ -277,7 +277,7 @@ The Golem can use up to 4 different runes, visible on the UI in wheel format;
 
 
 
-## Proof of concept and examples
+## Golem Moves Examples
 
 ### Step Pose (Blue Rune)
 
