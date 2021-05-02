@@ -134,6 +134,17 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 * Stats and input
 * Interfaces 
 
+#### Aux Game Mechanics
+
+#### Fail States / Health
+* If the Child falls a great distance or is struck by enemies too many times the screen will fade to black, and the gamestate that was saved the last time they walked past will be restored.
+#### Story Scenes
+* The game is story-focused and driven, and as such, many scripted events will happen throughout the game and it’s levels that will showcase the growing story between the Child and Golem.
+
+#### FMod and Game Audio
+* FMod will be used to handle the game’s soundscape, using dynamic background music that shifts based on the game state, as well as Unity’s built-in sound trigger/sound listeners to handle SFX.
+
+
 #### VFX Mechanics
 * Effects management systems (particle controllers, 3d and 2d asset management and animation support)
 * Visual noise controllers and modifiers (wind effects, sun and atmospherics; sun beams, fog etc.)
@@ -192,21 +203,13 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 ## Introduction
 
-The game will have the player control two characters, referred to as ‘The Golem’ and ‘The Child’, and have to use them both to complete puzzles and clear levels as the story progresses.
-
-  
-
-The game will need to feature a control scheme for both controller and keyboard play.
-
-  
-
-Before we go into suggesting any puzzles, the actual capabilities of the Child and the Golem need to be outlined.
-
-  
+The game will have the player control two characters, referred to as ‘The Golem’ and ‘The Child’, and have to use them both to complete puzzles and clear levels as the story progresses.  
 
 ## Child Capabilities
 
-  
+#### Climbing
+The child can grab and climb ledges and climbable surfaces, and shimmy across ledges to reach sections of level that the Golem cannot follow, or along thin platforms aligned along the back of the stage. On camera-facing walls with vines, the Child will be able to freely scale around as the player wishes, and can be used to more freely allow the Child to traverse the ruins in particular areas where perhaps, at that part of the level, the Golem is indisposed.
+
 
 | Button | Action |
 | ------ | ------ |
@@ -231,37 +234,56 @@ To summarize; The Golem has a set of runes it can hold at once (up to 4), each o
 
   
 
-## Golem Runes and Possibilities
+## Golem Gem/Runes and Possibilities
 
 ### Overview
-
+#### The ‘Gem/Rune’ System
 The Golem can use up to 4 different runes, visible on the UI in wheel format;
 
-![](https://lh6.googleusercontent.com/VV2ZpXM1eCUCpdO5yEzl5B-fqV0aJAHTYXIRLUDt8NvTC7jlX1qqfDKFM-ofCYiHa1P4pA5rpHqcs3wU2NhYjedcGzNQuYv77vARAJQxM0W89qaXXJetNn2vORG-GghvseipYRhG)
 
-Each face button / directional arrow key corresponds to a rune on the wheel. Each rune is represented on the wheel by an image that depicts (in rough art done by the ancient society) what the action might be. Different Runes might work in different ways-- A Blue rune, for example, might have the Golem pull a particular POSE that can be toggled on-and-off. Other Runes-- Like, Red Runes-- Might have the Golem perform a one-use Action that is done every time the button is pressed. Perhaps there are also Yellow Runes, which are special.
+* Each face button / directional arrow key corresponds to a rune on the wheel. Each rune is represented on the wheel by an image that depicts (in rough art done by the ancient society) what the action might be.  Activating a Rune will have the Golem take a pose, as described on the Rune- The Child can then use the Golem as a platform, scaling up it’s arms alongside the terrain to navigate to even the most extreme of reaches. Examples of this will be pictured further below.
 
+* The player will need to look at the puzzles and level ahead, consider what moves they will need while avoiding obstacles and enemies. Levels will likely be able to be completed without needing to adhere to a strict combination of moves, but this does allow us to design levels to reward particularly creative or ingenious use of the Golem. Some sections might be easier to complete if an exact combination is used, for example.
+‘Step’ 
+
+#### ‘Step’
+* The Golem can pull a  pose to become akin to a staircase for the player to jump up onto their head, using them as a platform to reach high places. In this example, the Golem’s hand is taken as a platform, and then the pose is double-tapped, allowing the safe descent of the Child. 
+
+#### ‘Rise’
+* The Golem extends its arms towards the sky, hands extended to the sides. Once the Child is on it’s head, the raised hands can be used as high-reaching platforms.
   
+#### ‘T Pose’ 
+* The Golem forms a bridge to close long gaps.
 
-Double-tapping a blue (pose) Rune perhaps has the Golem mirror themselves, turning and pulling the pose the other way.
+#### ‘Smash’ 
+* A move that causes the Golem to smash it’s fists down to one side or another. Defeats encroaching enemies and destroys rickety / cracked / unstable environment objects.
 
-  
+#### ‘Lift/Drop‘
+* When activated, the Lift/Drop Rune causes the Golem to grab the nearest grabbable object it can detect, or if none is found (and if they’re close enough), the Child can be lifted instead.
 
-Runes are picked up at various points through the level and swapped out on your Golem. The player needs to decide which runes they want to take with them as the level goes on to fit the level’s layout!
+#### ‘Leap’
+* The Golem performs a mighty leap upwards and in a target direction.
 
-  
+#### ‘Throw’ 
+* While lifting an object or the Child, the Golem can toss them at great distances and heights in a targeted direction. This will be needed in some levels to get the Child to the proper position to open the way for their much larger companion.
 
-Here are some suggestion runes and possible uses!
+#### Triggers, and Actions. 
+* The activation of a Trigger (pulling a lever, activating a crystal) that Trigger’s corresponding Action will occur (the rising of a lift, the extension of a bridge, opening of a door.)
+
+#### Buttons / Levers (Trigger)
+* The Child stands on the button to activate it’s Action.
+
+
+
+## Proof of concept and examples
 
 ### Step Pose (Blue Rune)
 
 ![](https://lh3.googleusercontent.com/l7U2is941pRm4_0-5Td18EusufonIArypZ2lznOdljAvmlSvNxYPVOhyXpIwh4Srrh548Imeokd4eLCU2O_CzKww5SsOOHG9IoMAzgFvkINZojEK1EZ0fakyXCABhtaC_TEE_BUw)
 
-  
-
+ 
 The Golem can pull a ‘Step’ pose to become akin to a staircase for the player to jump up onto their head, using them as a platform to reach high places.
 
-  
 
 ![](https://lh6.googleusercontent.com/3xa9_OW1lWjJVVkO1DLaXaFGnqKfDzJshIXGkdGseGUGmCPAYy97bJxs09EYx4jttgdpOKg-Cnodz-5yp2Ip7dO46MjoKgDqzmi9Jb7BT7IK4fqxBQiJWZNOev5wn_qHsSVTWLOS)
 
