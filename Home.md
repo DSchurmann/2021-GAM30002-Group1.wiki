@@ -1,6 +1,6 @@
 Welcome to the 2021-GAM30002-Group1 wiki!
 ![](https://lh5.googleusercontent.com/pK2h6G2p4U-Kx8hFSi1WUHl5P60km4jvLKbET7S6j0I9Cfnec3KskGRqS0RAC5w7xSp2-aSsPtdtjsSQ8u3_DhNhR0uMzH0yZj6U3pDDvAjs_h9xVWgeU2v65KD1-ymeUVSMfdak)  
-* A 2.5D puzzle platformer where you play as a feral-like child and a stoic golem, exploring the ruins of a lost civilization in order to escape to the surface while fostering a relationship with each other.
+A 2.5D puzzle platformer where you play as a feral-like child and a stoic golem, exploring the ruins of a lost civilization in order to escape to the surface while fostering a relationship with each other.
 
 
 
