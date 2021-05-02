@@ -12,7 +12,7 @@
 | Nick     | Composer                                              |
 
 ### Roles and Responsibilities
-#### Member: Joe        Roles: Producer & Narrative
+#### Member: Joe         Roles: Producer & Narrative
 For this project, Joe has been assigned the producer and narrative roles. Having experience in both fields, (writing up documentation, managing a team, writing short stories, story structure etc) it provides him with an understanding of what each role entails and what is expected from him by his teammates. In terms of being a producer, he’s responsible for managing the team by creating multiple documents (EX: A Schedule), setting and documenting meetings, setting work out via Trello and knowing how the team is progressing with their tasks (making sure work will be completed by their deadlines/documenting tasks that have been backlogged). In regards with the narrative role, he’s responsible for creating the game’s world and inhabitants, the narrative design, collaborating with designers so that the narrative and gameplay complement each other and creating the plot of the game.
 
 #### Member: Matt       Roles: Lead Programmer & General Artist
