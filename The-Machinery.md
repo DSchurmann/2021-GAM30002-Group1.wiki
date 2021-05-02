@@ -70,7 +70,123 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 
 ***
+### Software Structure
+* FMOD Controller
+* Game Manager
+* Scene Manager
+* UI Manager
+* Input System
+* Utility systems
+* Level Controller
+* Level loader
+* Player Controllers
+* Checkpoint system
+* Save/Load system
+* Enemy Controllers
+* Enemy spawn system
+* Animation Controller
+* Camera Controller
+* Cutscene management
+* 2D navigation support
 
+### Game Mechanics
+
+#### Tutorial system 
+* UI element mechanics, animation, scripted events
+* Interfaces and controller support
+
+#### Checkpoint system 
+* Saves and load the state of the game
+* Reloads player to current checkpoint position 
+* Keeps track of current checkpoint
+* Update new checkpoints
+* Graphic control, animation, scripted events
+* Interface
+
+#### UI Mechanics 
+* HUD
+* Menus
+* Icons
+* Graphic control
+* State machine, animation, scripted events
+
+#### Scene Management
+* Scene saving and passing variables
+* Pause game controller
+* Animation, scripted events
+* Input management
+* Selectability
+* Checkpoint system interface
+    
+#### Accessibility Options
+* Colourblind profile settings
+* Captions / storytelling (visual aids for pax?)
+* Remapping controls options
+* Wireless controller support
+* Support page for issues and tech problems [ticketed: see COD: Cold War Trello]
+
+#### Enemy Mechanics
+* Spawn when too far from golem
+* Despawn when scared away or leave
+* Attack behaviour
+* Behaviour state machine (GOAP?)
+* Navmesh and visible points defined
+* Stats and input
+* Interfaces 
+
+#### VFX Mechanics
+* Effects management systems (particle controllers, 3d and 2d asset management and animation support)
+* Visual noise controllers and modifiers (wind effects, sun and atmospherics; sun beams, fog etc.)
+* UI stuff
+* Animation controllers
+
+#### Soundscape Mechanics
+* FMOD support
+* Sound triggers
+* Sound effects management
+* Noise
+* Atmospherics
+* Interface support
+
+#### Environment Mechanics
+* Path controllers
+* Colliders
+* Level management
+* Scene Dependent Component triggers (eg. cutscene triggers)
+
+#### Puzzle Mechanics
+* Platforming mechanics
+* Collecting
+* Moving platforms
+* Pressure pad mechanics
+* Buttons and levers
+* Misc platforming mechanics
+* Gathering small & large target objects
+
+#### Character Mechanics
+* Inventory
+* Stats
+* Controller support
+* Movement
+* Interfaces with other entities
+* Interactions with objects
+* Animation control
+* Scripted events
+* Child  Mechanics: 
+* Climbing System
+* Golem: 
+* Gem / rune moveset (Check Details section)
+
+
+#### Golem gem/runes and movesets: 
+#### Gems/Runes
+* Equipping a run gives the golem access to a new move;
+* Runes contain poses or actions.
+* Poses create a static formation that can traversed by the child
+* Actions are one-off motions that can be used to get an effect (eg. slam the ground)
+* Swapping runes out with each other changes the capabilities of the Golem.
+* Press a button to activate its corresponding move.
+* Double tap to mirror the pose or action.
 
 # Mechanic Overview
 
