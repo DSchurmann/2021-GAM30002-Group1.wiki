@@ -6,6 +6,7 @@ A 2.5D puzzle platformer where you play as a feral-like child and a stoic golem,
 
 * [Brand Identity](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Brand-Identity-and-Intended-Audience) - Brand Identity and Intended Audience
 * [Machinery](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Machinery) - The Machinery
+* [Narrative](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Narrative) - The Narrative
 * [Platform](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Platform) - The Platform
 * [Schedule](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Schedule) - The Schedule
 * [Team](https://github.com/DSchurmann/2021-GAM30002-Group1/wiki/The-Team) - The Team
