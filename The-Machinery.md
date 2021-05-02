@@ -4,7 +4,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
   
 
-* [Mechanic Overview](#Mechanic-Overview)
+* [Software Structure](#Software-Structure)
 
 * [Introduction](#Introduction)
 
