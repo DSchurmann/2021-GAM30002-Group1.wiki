@@ -16,7 +16,7 @@ Golem Game Mechanic Discussion / Puzzle Ideas
 
 * [Golem Capabilities](#Golem-Capabilities)
 
-* [Gem/Rune System](#Gem/Rune System)
+* [Gem/Rune System](#Rune System)
 
 * [Step Pose (Blue Rune)](#Step-Pose-Blue-Rune)
 
@@ -233,7 +233,7 @@ Jumping at a ledge will have the child hang from it. Pressing this input again w
 To summarize; The Golem has a set of runes it can hold at once (up to 4), each of which offer the Golem a different command. These commands can be input via the corresponding face buttons for each rune. The Runes, and their uses, will be what creates much of the puzzle gameplay.
 
 
-### Gem/Rune System
+### Rune System
 #### The ‘Gem/Rune’ System
 The Golem can use up to 4 different runes, visible on the UI in wheel format;
 
