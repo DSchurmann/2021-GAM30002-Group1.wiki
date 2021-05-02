@@ -1,4 +1,4 @@
-Golem Game Mechanic Discussion / Puzzle Ideas
+### The Machinery
 
 ----------
 
