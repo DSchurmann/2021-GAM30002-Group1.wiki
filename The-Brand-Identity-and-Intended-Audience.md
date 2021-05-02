@@ -9,4 +9,4 @@ In general the demographics we are targeting are those in their teens to those i
  
  
 ### Demographic(s) Statistics:
-We are especially targeting these demographics as outlined in the IGEA (Interactive Games & Entertainment Access) report for the year 2020 “The power of Games” noting that the age brackets of players who spent the most time playing games were those in the 15-24 age bracket as well as those in the 25-34 age bracket (Pg 18 of the IGEA Power Of Games 2020 report) which makes them a prime audience to target as the themes covered within the game are at an acceptable level for these players.
+We are especially targeting these demographics as outlined in the IGEA [(Interactive Games & Entertainment Access)](https://igea.net/wp-content/uploads/2019/08/DA20-Report-FINAL-Aug19.pdf) report for the year 2020 “The power of Games” noting that the age brackets of players who spent the most time playing games were those in the 15-24 age bracket as well as those in the 25-34 age bracket (Pg 18 of the IGEA Power Of Games 2020 report) which makes them a prime audience to target as the themes covered within the game are at an acceptable level for these players.
