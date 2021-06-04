@@ -137,6 +137,7 @@
 * Stats
 * Controller support
 * Movement
+* Swap between Child and Golem
 * Interfaces with other entities
 * Interactions with objects
 * Animation control
