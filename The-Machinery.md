@@ -88,11 +88,9 @@
 * Interfaces
 
 #### Rail System
-This rail system works in a similar way, using nodes, but is set up differently. The rail is an empty object containing a rail script that contains an array of the nodes and handles calculations for the path between nodes. The nodes are children of the empty object and are added to the array at runtime.  
-![](https://lh5.googleusercontent.com/iuGPP4BNxFG-GeLwEu-XJj2Ntk6I2sV1tfIXantZVDIS9BFQT5JANKrz3WkN80i82cST-Yvdi0dTLCi98oSs6KRPSZhAIkEPuxsiuyPSfmca_TFEH5Lh59S1SJqCdOyvjRhMcm-q)  
-For movement between the nodes, a catmull-rom spline is used to smooth the character’s movement.  
-![](https://lh4.googleusercontent.com/umL4ltwvbwy9uqVySS1oCkMad1Rrm29y5jeWNKu8gE0nCeFYTFDLz7dd2wnASU0swQqkSRU4rovGMbhJDJawIuDaaUbAjb7aokYqY0KPnYZE9t0grpcrCWffdyoijCWXwbNLEChI)  
-In the image above, each node is represented by a cube, the dotted line is the direct link between them and the solid line shows the path the character should take, based on the spline calculations. The calculation for the spline ignores the Y axis, allowing the player to jump and also resulting in the nodes ignoring height when calculating the player’s position along each segment. Currently using the legacy input system, the direction is based on the “Horizontal” axis.
+* Move the characters along a rail, locking Z-axis movement
+* Swap between different Z-planes for different levels of interactivity
+* Allow for child and golem only rails
 
 #### Aux Game Mechanics
 
