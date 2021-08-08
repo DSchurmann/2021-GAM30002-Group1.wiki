@@ -20,6 +20,8 @@
 
 * [Golem Moves Examples](#Golem-Moves-Examples)
 
+* [Editor Tools](#Editor-Tools)
+
 
 ***
 ### Software Structure
@@ -667,3 +669,11 @@ Before activating the shield.
 ![](https://lh6.googleusercontent.com/DtzEDu32RKJTH9ZG3E8L5mEhqdwP2s9RdaKKX2p_PFxXZSaJllfLFxsOZNgJa98Taa1O5tf11tRmX2q2c5bs_fj7TKg2Dy3Y9DWtvi63N_yUlY7pWTXIzHdwfy77lQqBNFQ0OFp-)
 
 The bridge extends, the gate lifts, the Child can proceed.
+
+## Editor Tools
+### Rail System
+The rail system tool, in a scene without a preexisting rail object, initially displays only an add rail button in the window. Once the button is pressed a rail object will be instantiated with 4 nodes and the rail will be selected.<br />
+The window will now display information retaining to the newly spawned rail, including the name, which is changeable from the window, the colour of the rail and nodes, the option to delete the rail, a button that selects the rail and a sliders to change the path size. The path size slide changes the radius of the circles that are drawn along the path. This is useful to simulate the size of the object moving along the rail to make sure the object fits through all objects in the scene.<br />
+The section with the node data contains a button to add a new node to the rail, that is instantiated at the position of the last node in the rail, a button for each node, that once pressed selects the corresponding node, a button to delete the node and a slider to change the visual size of the node.<br />
+The tool refreshes it's rail data whenever a new scene is loaded into the editor or the editor recompiles after external changes to make sure all rail data displayed is up to date. when the tool is initially opened, it searches the current scene for existing rails and displays their information, if there is any.<br />
+when the rail is drawn in the scene view, it contains 2 line, a solid line and a path of circles. The solid line shows the connecting nodes, making it easy to see which nodes connect to each other and the direction the rail moves. The path of circles are drawn on top of the ground that the rail is above, showing the exact path the objects traversing them will take.
