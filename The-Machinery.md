@@ -49,6 +49,7 @@
 #### Tutorial system 
 * UI element mechanics, animation, scripted events
 * Interfaces and controller support
+  * UI changes prompts depending on the input type detected
 
 #### Checkpoint system 
 * Saves and load the state of the game
@@ -148,6 +149,7 @@
 * Climbing System
 * Golem: 
 * Gem / rune moveset (Check Details section)
+* Interactable Objects
 
 
 #### Golem gem/runes and movesets: 
@@ -168,6 +170,9 @@ The game will have the player control two characters, referred to as ‘The Gole
 
 #### Climbing
 The child can grab and climb ledges and climbable surfaces, and shimmy across ledges to reach sections of level that the Golem cannot follow, or along thin platforms aligned along the back of the stage. On camera-facing walls with vines, the Child will be able to freely scale around as the player wishes, and can be used to more freely allow the Child to traverse the ruins in particular areas where perhaps, at that part of the level, the Golem is indisposed.
+
+#### Interacting with Objects
+During gameplay there will be some objects that the child can interact with, for example, a book that the child can read giving the player an insight into the lore of the game world.
 
 
 | Button | Action |
